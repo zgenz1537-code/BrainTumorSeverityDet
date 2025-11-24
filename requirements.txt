@@ -1,0 +1,14 @@
+tensorflow==2.15.0
+keras
+keras-applications
+keras-preprocessing
+scikit-learn
+scikit-image
+numpy
+pandas
+opencv-python
+matplotlib
+seaborn
+tqdm
+prettytable
+pyqt5

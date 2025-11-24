@@ -1,0 +1,6 @@
+Data/
+model/
+models/
+results/
+.vscode/
+__pycache__/
